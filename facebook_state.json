@@ -1,14 +1,6 @@
 {
   "processed_posts": [
     {
-      "classification": "emergency",
-      "delivered_at_utc": null,
-      "delivery_status": "ignored",
-      "first_seen_at_utc": "2026-11-10T11:43:15.286802+00:00",
-      "post_id": "1663599382220709",
-      "pushover_priority": null
-    },
-    {
       "classification": "not_an_outage",
       "delivered_at_utc": null,
       "delivery_status": "ignored",
@@ -159,6 +151,14 @@
       "first_seen_at_utc": "2026-11-30T04:24:38.466267+00:00",
       "post_id": "1685962663317714",
       "pushover_priority": 0
+    },
+    {
+      "classification": "not_an_outage",
+      "delivered_at_utc": null,
+      "delivery_status": "ignored",
+      "first_seen_at_utc": "2026-11-30T16:07:40.487217+00:00",
+      "post_id": "1686215486625765",
+      "pushover_priority": null
     }
   ],
   "scheduled_outages": [
