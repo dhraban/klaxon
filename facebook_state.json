@@ -1,14 +1,6 @@
 {
   "processed_posts": [
     {
-      "classification": "scheduled",
-      "delivered_at_utc": "2026-11-30T04:24:38.466267+00:00",
-      "delivery_status": "sent",
-      "first_seen_at_utc": "2026-11-30T04:24:38.466267+00:00",
-      "post_id": "1685962663317714",
-      "pushover_priority": 0
-    },
-    {
       "classification": "not_an_outage",
       "delivered_at_utc": null,
       "delivery_status": "ignored",
@@ -158,6 +150,14 @@
       "delivery_status": "ignored",
       "first_seen_at_utc": "2026-12-17T07:10:56.916897+00:00",
       "post_id": "1705482628032384",
+      "pushover_priority": null
+    },
+    {
+      "classification": "not_an_outage",
+      "delivered_at_utc": null,
+      "delivery_status": "ignored",
+      "first_seen_at_utc": "2026-12-18T02:10:40.854181+00:00",
+      "post_id": "1706278434619470",
       "pushover_priority": null
     }
   ],
