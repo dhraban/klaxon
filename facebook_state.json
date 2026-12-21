@@ -4,14 +4,6 @@
       "classification": "not_an_outage",
       "delivered_at_utc": null,
       "delivery_status": "ignored",
-      "first_seen_at_utc": "2026-12-04T21:58:13.523082+00:00",
-      "post_id": "1149458121388561",
-      "pushover_priority": null
-    },
-    {
-      "classification": "not_an_outage",
-      "delivered_at_utc": null,
-      "delivery_status": "ignored",
       "first_seen_at_utc": "2026-12-05T12:37:31.099660+00:00",
       "post_id": "1465007448503176",
       "pushover_priority": null
@@ -158,6 +150,14 @@
       "delivery_status": "ignored",
       "first_seen_at_utc": "2026-12-20T23:27:01.559529+00:00",
       "post_id": "1706378924609421",
+      "pushover_priority": null
+    },
+    {
+      "classification": "not_an_outage",
+      "delivered_at_utc": null,
+      "delivery_status": "ignored",
+      "first_seen_at_utc": "2026-12-21T02:37:16.502364+00:00",
+      "post_id": "1709369127643734",
       "pushover_priority": null
     }
   ],
