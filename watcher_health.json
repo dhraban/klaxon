@@ -1,12 +1,12 @@
 {
   "audit_succeeded": true,
-  "audited_at_utc": "2027-01-01T18:28:03.049883Z",
-  "period_started_at_utc": "2026-12-31T18:04:46.248532+00:00",
+  "audited_at_utc": "2027-01-02T17:02:31.688698Z",
+  "period_started_at_utc": "2027-01-01T18:28:03.050085+00:00",
   "run_count": 4,
   "expected_runs": 96,
   "minimum_fraction": 0.9,
   "minimum_count": 86.4,
   "status": "degraded",
   "summary": "Facebook watcher checks were below the acceptable threshold.",
-  "reset_at_utc": "2027-01-01T18:28:03.051522Z"
+  "reset_at_utc": "2027-01-02T17:02:31.690796Z"
 }
